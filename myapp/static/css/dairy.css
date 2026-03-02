@@ -1,0 +1,438 @@
+
+body{
+    margin: 0px;
+    padding: 0px;
+}
+nav{
+    background-color:lightgreen;
+    width: 100%;
+    height: 800px;
+    margin-top: -2%;
+
+}
+.tg{
+    margin-left: 5%;
+    
+}
+
+
+.eat{
+    position: relative;
+   
+    width: 100%;
+    height: 1000px;
+    margin-top: 2%;
+}
+.tagline{
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    margin-top: 15%;
+    font-size: 50px;
+}
+.statement{
+    text-align: center;
+}
+.statement1{
+    text-align: center;
+}
+.fake{
+    position: absolute;
+    right: 1%;
+    width: 70%;
+    height: 280px;
+    border-radius: 10px;
+    top: 3%;
+    opacity: 0.6;
+ 
+}
+
+.bicies{
+    border-radius: 10px;
+    position: absolute;
+    top: 34%;
+    right: 49%;
+    opacity: 0.6;
+   
+}
+.bts{
+    font-size: 20px;
+    padding: 5px;
+    color: white;
+    background-color: blue;
+    border: none;
+    border-radius: 5px;
+    position: absolute;
+    top: 36%;
+    right: 62%;
+}
+.cashs{
+    position: absolute;
+    top: 58%;
+    right: 66%;
+}
+.add{
+    font-size: 20px;
+    padding: 10px;
+    color: white;
+    background-color: green;
+    border: none;
+    border-radius: 5px;
+    position: absolute;
+    top: 65%;
+    right: 62%;
+     cursor: pointer;
+}
+.add:hover{
+    background-color: orange;
+}
+.tin{
+    position: absolute;
+    top: 34%;
+    right: 25%;
+    border-radius: 10px;
+    opacity: 0.6;
+}
+.bst{
+    font-size: 20px;
+    padding: 5px;
+    color: white;
+    background-color: blue;
+    border: none;
+    border-radius: 5px;
+    position: absolute;
+    top: 36%;
+    right: 38%;
+}
+.payment{
+    position: absolute;
+    top: 58%;
+    right: 42%;
+}
+.adds{
+     font-size: 20px;
+    padding: 10px;
+    color: white;
+    background-color: green;
+    border: none;
+    border-radius: 5px;
+    position: absolute;
+    top: 65%;
+    right: 37%;
+     cursor: pointer;
+}
+.adds:hover{
+     background-color: orange;
+}
+.shake{
+    position: absolute;
+    top: 34%;
+    right: 1%;
+    border-radius: 10px;
+    opacity: 0.6;
+}
+.dst{
+    position: absolute;
+    top: 36%;
+    right: 14%;
+    border-radius: 5px;
+    border: none;
+    font-size: 20px;
+    padding: 5px;
+    color: white;
+    background-color: blue;
+
+}
+.payments{
+    position: absolute;
+    top: 58%;
+    right: 18%;
+}
+.adding{
+    font-size: 20px;
+    padding: 10px;
+    color: white;
+    background-color: green;
+    border: none;
+    border-radius: 5px;
+    position: absolute;
+    top: 65%;
+    right: 13%;
+     cursor: pointer;
+}
+.adding:hover{
+    background-color: orange;
+}
+.litre{
+    position: absolute;
+    top: 54%;
+    right: 60%;
+}
+.litres{
+    position: absolute;
+    top: 54%;
+    right: 35%;
+}
+.literss{
+    position: absolute;
+    top: 54%;
+    right: 3%;
+}
+.bpt{
+    position: absolute;
+    top: 72%;
+    right: 1%;
+    border-radius: 10px;
+    opacity: 0.6;
+}
+.arrived{
+    position: absolute;
+    top: 74%;
+    right: 14%;
+    border-radius: 5px;
+    border: none;
+    font-size: 20px;
+    padding: 5px;
+    color: white;
+    background-color: blue;
+}
+.berries{
+    position: absolute;
+    top: 93%;
+    right: 3%;
+}
+.bill{
+     position: absolute;
+    top: 97%;
+    right: 18%;
+}
+.click{
+    font-size: 20px;
+    padding: 10px;
+    color: white;
+    background-color: green;
+    border: none;
+    border-radius: 5px;
+    position: absolute;
+    top: 104%;
+    right: 14%;
+     cursor: pointer;
+}
+.click:hover{
+    background-color: orange;
+}
+.coffee{
+   position: absolute;
+    top: 72%;
+    right: 25%;
+    border-radius: 10px; 
+    opacity: 0.6;
+}
+.arriving{
+    position: absolute;
+    top: 74%;
+    right: 38%;
+    border-radius: 5px;
+    border: none;
+    font-size: 20px;
+    padding: 5px;
+    color: white;
+    background-color: blue;
+}
+.cubes{
+     position: absolute;
+    top: 93%;
+    right: 28%;
+}
+.cube{
+    position: absolute;
+    top: 97%;
+    right: 42%; 
+}
+.pending{
+     font-size: 20px;
+    padding: 10px;
+    color: white;
+    background-color: green;
+    border: none;
+    border-radius: 5px;
+    position: absolute;
+    top: 104%;
+    right: 37%;
+     cursor: pointer;
+}
+.pending:hover{
+    background-color: orange;
+}
+.lemon{
+    border-radius: 10px;
+    position: absolute;
+    top: 72%;
+    right: 49%;
+    opacity: 0.6;
+}
+.dt{
+    font-size: 20px;
+    padding: 5px;
+    color: white;
+    background-color: blue;
+    border: none;
+    border-radius: 5px;
+    position: absolute;
+    top: 74%;
+    right: 62%;
+}
+.mile{
+   position: absolute;
+    top: 93%;
+    right: 51%; 
+}
+.discount{
+    position: absolute;
+    top: 97%;
+    right: 66%;
+}
+.count{
+    font-size: 20px;
+    padding: 10px;
+    color: white;
+    background-color: green;
+    border: none;
+    border-radius: 5px;
+    position: absolute;
+    top: 104%;
+    right: 62%;
+     cursor: pointer;
+}
+.count:hover{
+    background-color: orange;
+}
+.cola{
+    position: absolute;
+    top: 112%;
+    right: 1%;
+    border-radius: 10px;
+    opacity: 0.6;
+}
+.sprite{
+    position: absolute;
+    top: 114%;
+    right: 14%;
+    border-radius: 5px;
+    border: none;
+    font-size: 20px;
+    padding: 5px;
+    color: white;
+    background-color: blue;
+}
+.start{
+    position: absolute;
+    top: 133%;
+    right: 3%;
+}
+.break{
+    position: absolute;
+    top: 137%;
+    right: 18%;
+}
+.logout{
+    font-size: 20px;
+    padding: 10px;
+    color: white;
+    background-color: green;
+    border: none;
+    border-radius: 5px;
+    position: absolute;
+    top: 144%;
+    right: 14%;
+     cursor: pointer;
+}
+.logout:hover{
+    background-color: orange;
+}
+.applejuice{
+    position: absolute;
+    top: 112%;
+    right: 25%;
+    border-radius: 10px; 
+    opacity: 0.6;
+}
+.thumsup{
+    position: absolute;
+    top: 114%;
+    right: 38%;
+    border-radius: 5px;
+    border: none;
+    font-size: 20px;
+    padding: 5px;
+    color: white;
+    background-color: blue;
+}
+.cherrys{
+    position: absolute;
+    top: 133%;
+    right: 38%;
+}
+.bilnk{
+    position: absolute;
+    top: 137%;
+    right: 42%;    
+}
+.login{
+   font-size: 20px;
+    padding: 10px;
+    color: white;
+    background-color: green;
+    border: none;
+    border-radius: 5px;
+    position: absolute;
+    top: 144%;
+    right: 38%;  
+     cursor: pointer;
+}
+.login:hover{
+    background-color: orange;
+}
+.water{
+    border-radius: 10px;
+    position: absolute;
+    top: 112%;
+    right: 49%;
+    opacity: 0.6;
+}
+.soda{
+     font-size: 20px;
+    padding: 5px;
+    color: white;
+    background-color: blue;
+    border: none;
+    border-radius: 5px;
+    position: absolute;
+    top: 114%;
+    right: 62%;
+}
+.cherry{
+    position: absolute;
+    top: 133%;
+    right: 51%; 
+}
+.billing{
+    position: absolute;
+    top: 137%;
+    right: 66%;
+}
+.log{
+   font-size: 20px;
+    padding: 10px;
+    color: white;
+    background-color: green;
+    border: none;
+    border-radius: 5px;
+    position: absolute;
+    top: 144%;
+    right: 62%; 
+    cursor: pointer;
+}
+.log:hover{
+    background-color: orange;
+}

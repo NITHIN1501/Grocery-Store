@@ -1,0 +1,605 @@
+span{
+    color: red;
+    
+}
+body {
+    margin: 0;
+    font-family: Arial;
+  
+   
+   
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    background: rgb(137, 176, 207);
+    padding: 15px;
+    color: white;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 10px;
+    font-weight: bold;
+}
+.img{
+    margin-left: 40%;
+    display: block;
+     top: 10%;
+     right: 10%;
+    width: 50%;
+    position: absolute;
+    
+    
+    
+}
+.h1{
+    margin-left: 25px;
+    font-family:'sans-serif';
+    font-size: 40px;
+    padding: 0px;
+    position: absolute;
+    top: 17%;
+   
+}
+
+.dis{
+     position: absolute;
+     top: 10%;
+     right: 82%;
+    
+}
+.mn{
+    position: absolute;
+    top:3%;
+}
+.fresh{
+   
+    top: 33%;
+    border-radius: 5px;
+    position: absolute;
+    right: 73%;
+}
+
+.wide{
+    position: absolute;
+    top: 10%;
+}
+h1{
+     margin-left: 30px;
+     
+     
+}
+.h3{
+     margin-left: 30px;
+      font-size: 40px;
+}
+.home{
+     background-color:lightgrey;
+    top: 3%;
+    position: relative;
+    width: 100%;
+    height: 800px;
+}
+.best{
+font-size: 40px;
+}
+.best1{
+    font-size: 40px;
+    font-family: 'Montserrat', sans-serif;
+}
+.organic{
+    margin-top: 5%;
+    font-family: 'Montserrat', sans-serif;
+}
+p{
+    float: right;
+    margin-top: -10%;
+    margin-right: 3%;
+    font-size: 17px;
+}
+.delivery{
+    margin-left: 2%;
+}
+.para{
+    margin-top: 3%;
+    float: left;
+    margin-left: 2%;
+    
+}
+
+.container{
+    margin-top: -13.5%;
+    margin-left: 36%;
+}
+.app{
+    margin-left: -0.5%;
+}
+.context{
+    margin-top: -13.5%;
+    margin-left: 66%;
+}
+.apps{
+    margin-left: -2%;
+}
+.para1{
+    margin-right: 64%;
+    margin-top: 5%;
+}
+.para2{
+    margin-top: -25%;
+    margin-right: 15%;
+}
+.beverage{
+    display:flex;
+    flex-direction: row;
+    margin-top: 15%;
+    margin-left: 2.5%;
+   
+}
+.beverage img{
+     display:flex;
+    flex-direction: row;
+    margin: 10px;
+    border-radius: 10px;
+    opacity: 0.8;
+  
+}
+.newarrival{
+    position: relative;
+}
+.cutoff{
+    position: absolute;
+    top: 30px;
+    left: 30px;
+    background-color: orange;
+    color: white;
+    border-radius: 5px;
+    padding: 6px 12px;
+    font-weight: bold;
+    border: none;
+
+}
+.stock{
+    position: absolute;
+    top: 40%;
+    left:10%;
+    color:white;
+}
+.drinks{
+    position: absolute;
+    top:50%;
+    left:3%
+}
+.shop{
+    position:absolute;
+    top: 80%;
+    left: 10%;
+    padding: 15px;
+    font-size: 20px;
+    background-color: white;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+   text-decoration: none;
+    
+}
+.shop:hover{
+    background-color: orange;
+    color: white;
+  
+    
+}
+.catagory{
+    text-align: center;
+    justify-content: center;
+}
+.element{
+    opacity: 0.6;
+}
+.bakery{
+    align-items: center;
+    justify-content: center;
+    margin-left: 18%;
+   
+    
+}
+.Seafood{
+    padding: 10px;
+    font-size: 20px;
+    color:black;
+    cursor: pointer;
+    border-radius: 10px;
+    margin-right: 2%;
+    border: none;
+}
+.Seafood:hover{
+    background-color:lightgreen;
+}
+.catagory_btn{
+    display:inline-block;
+    padding: 10px 20px;
+    background-color:black;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 500;
+}
+.catagory_btn:hover{
+    background-color:orange;
+}
+ .dual{
+    position: relative;
+ }
+ .dual img{
+    margin-top: 2%;
+    opacity: 0.6;
+    
+ }
+ .pure{
+    position: absolute;
+    top: 10%;
+    right: 45%;
+ }
+ .healthy{
+    position: absolute;
+    top: 15%;
+    right: 30%;
+    font-size: 45px;
+ }
+ .purety{
+    position: absolute;
+    top:47%;
+    right: 25%;
+ }
+ .btn-btn{
+   position:absolute;
+    top: 45%;
+    right: 50%;
+    padding: 15px;
+    font-size: 20px;
+    background-color: black;
+    color:white;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+ }
+ .btn-btn:hover{
+    background-color:green;
+
+ }
+ .tomato{
+    position: relative;
+ }
+ .tomato img{
+    opacity: 0.6;
+ }
+ .farm{
+    position: absolute;
+    top:5%;
+    font-size: 30px;
+ }
+ .quality{
+    position: absolute;
+    top: 3%;
+    right: 5%;
+ }
+ .dolor{
+    position: absolute;
+    top: 28%;
+    right: 60%;
+    opacity: 0.6;
+ }
+ .mango{
+    position: absolute;
+    top: 30%;
+    right: 0.25px;
+    opacity: 0.6;
+ }
+.more{
+    position:absolute;
+    top: 25%;
+    right: 80%;
+    padding: 15px;
+    font-size: 20px;
+    background-color: black;
+    color:white;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+}
+.more:hover{
+    background-color: green;
+}
+.beat{
+    text-align: center;
+    margin-top: 5%;
+}
+.bestseller{
+    text-align: center;
+}
+.integer{
+    text-align: center;
+    margin-top: 1%;
+    margin-right: 30%;
+}
+.market{
+    display: flex;
+    justify-content: space-between;
+}
+.marketing{
+    display:flex;
+    flex-direction: row;
+    position: relative;
+  
+}
+
+
+.off{
+    position: absolute;
+    top: 33%;
+    right: 70%;
+    background-color: red;
+    color: white;
+    padding: 5px;
+    border-radius: 5px;
+    border: none;
+}
+.marketing img{
+    margin-top: 25%;
+    margin-left: 1%;
+    padding: 10px;
+    border-radius:10px;
+    opacity: 0.6;
+}
+.apples{
+    position: absolute;
+    top: 94%;
+}
+.money{
+    position: absolute;
+    top:120%;
+}
+.cart{
+    position: absolute;
+    top: 140%;
+    font-size: 30px;
+    padding: 10px;
+    color:white;
+    background-color: green;
+    margin-left: 6%;
+    border-radius: 5px;
+    border:none;
+    cursor: pointer;
+    text-decoration: none;
+}
+.cart:hover{
+    background-color: orange;
+}
+
+.exclusive{
+    background-color:#F2Dc8c;
+    height: 1200px;
+    margin-top: 15%;
+    position: relative;
+}
+.out{
+    position: absolute;
+    top: 7%;
+    right: 47%;
+}
+.fashion{
+    position: absolute;
+    top:13%;
+    right: 37%;
+    font-size: 40px;
+}
+.fashions{
+    position: absolute;
+    top: 17%;
+    right: 43%;
+     font-size: 40px;
+}
+.lorem{
+    position: absolute;
+    top: 35%;
+    right: 25%;
+}
+.lorems{
+     position: absolute;
+    top: 37%;
+    right: 30%;
+}
+.chocolate{
+    position: absolute;
+    top: 35%;
+    right: 68%;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.cake{
+    position: absolute;
+    top: 59%;
+    right: 68%;
+    border-radius: 10px;
+      cursor: pointer;
+}
+.smooth{
+    position: absolute;
+    right: 37%;
+    top:35%;
+    border-radius: 10px;
+      cursor: pointer;
+}
+.basket{
+    position: absolute;
+    right: 5%;
+    top: 35%;
+    border-radius: 10px;
+      cursor: pointer;
+}
+.footer{
+    position: relative;
+    background-color: green;
+    margin-top: 3%;
+    height: 800px;
+    opacity: 0.6;
+}
+.mega{
+    position: absolute;
+    top: 8%;
+    right: 90%;
+    width: 8%;
+}
+.shipping{
+    position: absolute;
+    right: 71%;
+    top: 7%;
+    color: white;
+}
+.free{
+    position: absolute;
+    top: 32%;
+    right:68%;
+    color: white;
+}
+.daily{
+    position: absolute;
+    right: 33%;
+    top: 7%;
+    color: white;
+}
+.magnet{
+    position: absolute;
+    right: 59%;
+    top:8%;
+    color: white;
+    
+}
+.freelance{
+    position: absolute;
+    top: 32%;
+    right:37%;
+    color: white;
+}
+.products{
+    position: absolute;
+    right: 21%;
+    top:8%
+}
+.product{
+    position: absolute;
+    right: 2%;
+    top:7%;
+    color: white;
+}
+.freshness{
+    position: absolute;
+    top: 32%;
+    right: 1%;
+    color: white;
+}
+.information{
+    position: absolute;
+    top: 30%;
+    color: white;
+}
+.about{
+    position: absolute;
+    top: 35%;
+    right: 93%;
+    cursor: pointer;
+    color: white;
+}
+.contact{
+    position: absolute;
+    top: 38%;
+    right: 92.5%;
+    cursor: pointer;
+    color: white;
+}
+.cat{
+    position: absolute;
+    top: 30%;
+    right: 60%;
+    color: white;
+}
+.crunch{
+    position: absolute;
+    top: 35%;
+    right: 62%;
+    cursor: pointer;
+    color: white;
+}
+.chips{
+    position: absolute;
+    top: 38%;
+    right: 63%;
+    cursor: pointer;
+    color: white;
+}
+.chip{
+    position: absolute;
+    top: 41%;
+    right: 63%;
+    cursor: pointer;
+    color: white;
+}
+.meal{
+    position: absolute;
+    top: 44%;
+    right: 65%;
+    cursor: pointer;
+    color: white;
+}
+.meals{
+    position: absolute;
+    top: 47%;
+    right: 63%;
+    cursor: pointer;
+    color: white;
+}
+.news{
+    position: absolute;
+    top: 30%;
+    right: 18%;
+    color: white;
+}
+.newspaper{
+    position: absolute;
+    top: 55%;
+    right: 20%;
+    color: white;
+}
+.address{
+    position: absolute;
+    right: 15%;
+    top: 45%;
+    font-size: 15px;
+    width: 25%;
+    height: 30px;
+    padding: 5px;
+    border-radius: 5px;
+    border: none;
+}
+.tip{
+    position: absolute;
+    top: 70%;
+    color: white;
+}
+.made{
+    position: absolute;
+    top: 70%;
+    right: 40%;
+    color: white;
+}
+.terms{
+    position: absolute;
+    top: 70%;
+    right: 10%;
+    color: white;
+}
+

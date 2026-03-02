@@ -1,0 +1,36 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Grocery Store</title>
+    <link rel="stylesheet" href="{% static 'css/grocery_list.css' %}">
+</head>
+<body>
+
+<h1>Grocery Store 🛒</h1>
+
+<div style="display:flex; flex-wrap:wrap; gap:20px;">
+
+{% for product in grocerys %}
+
+    <div style="border:1px solid gray; padding:10px; width:200px;">
+        
+        {% if product.image %}
+            <img src="{{ product.image.url }}" width="150">
+        {% endif %}
+
+        <h3>{{ product.Items }}</h3>
+        <p>₹ {{ product.Price }}</p>
+
+        <a href="{% url 'add_to_cart' product.id %}">Add to Cart </a>
+
+    </div>
+
+{% empty %}
+    <p>No products available</p>
+{% endfor %}
+
+</div>
+
+</body>
+</html>

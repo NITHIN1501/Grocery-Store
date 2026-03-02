@@ -1,0 +1,206 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Django</title>
+    <link rel="stylesheet" href="{% static 'css/home.css' %}">
+</head>
+<body>
+    <nav>
+    <a href="/home/"class="link">Home</a> 
+    <a href="/about/"class="link">About</a>
+    <a href ="/catagory/"class="link">catagory</a>
+    <a href="/offers/"class="link">offers</a>
+    <a href="/cart/"  class="wide">Cart</a>
+  
+</nav>
+<div class="home">
+     <h1 class="mn">MN <span>ORGANICS</span></h1>
+      <h2 class="dis">Discount upto 20%</h2>
+      <h1 class="h1">Buy Fresh And<br>Organic Grocery<br>Food</h1>
+     <img src="https://premium-html-templates.mgtechnologies.co.in/mg-organics/assets/images/gallery/Banner-rectangle-img.jpg" class="fresh">
+      
+      <img src="https://premium-html-templates.mgtechnologies.co.in/mg-organics/assets/images/banner/banner-img.png" class="img">
+</div>
+      <div class="organic">
+        <h2 class="org">WHY CHOOSE MN ORGANIC</h2>
+        <h1 class="best">Best Grocery store for</h1>
+        <h1 class="best1">Daily needs</h1>
+        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the <br>industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type<br> and scrambled it to make a type specimen book</p>
+      </div>
+   
+      <hr>
+      <div>
+     
+         <img src="https://premium-html-templates.mgtechnologies.co.in/mg-organics/assets/images/icons/Truck.svg" class="delivery"/>
+         <h1>Fastest Delivery Within 30<br> Minutes</h1>
+         <p class="para">Lorem Ipsum is simply dummy text of the printing<br> and typesetting industry dummy text ever since the <br>1500s when an unknown printer took a.</p>
+      </div>
+        <div class="container">
+            <img src="https://premium-html-templates.mgtechnologies.co.in/mg-organics/assets/images/icons/mobile.svg" class="order">
+            <h1 class="app">Order Instant From Our<br> App</h1>
+            <p class="para1">Lorem Ipsum is simply dummy text of the printing<br> and typesetting industry dummy text ever since the <br>1500s when an unknown printer took a.</p>
+            
+        </div>
+        <div class="context">
+            <img src="https://premium-html-templates.mgtechnologies.co.in/mg-organics/assets/images/icons/Map.svg">
+            <h1 class="apps">Track Your Order With Map<br> Coverage</h1>
+            <p class="para2">Lorem Ipsum is simply dummy text of the printing<br> and typesetting industry dummy text ever since the <br>1500s when an unknown printer took a.</p>
+        </div>
+        <div class="beverage">
+            <div class="newarrival">
+                <img src="{% static 'image/beverage.jpg' %}" width="400">
+                 <button class="cutoff">40% Off</button>
+                 <h3 class="stock">Beverage</h3>
+                 <h1 class="drinks">Daily & Beverages</h1>
+                 <a href="/dairy/" class="shop">Shop Now</a>
+
+            </div>
+            <div class="newarrival">
+                <img src="{% static 'image/veg.jpg' %}" width="400" height="350">
+                <button class="cutoff">New Arrival</button>
+                <h3 class="stock">Vegetarian</h3>
+                <h1 class="drinks">Fruit & Vegetables</h1>
+                <a href="/FruitsVegetables/" class="shop">Shop Now</a>
+                
+            </div>
+            <div class="newarrival">
+                <img src="{% static 'image/meat.jpg' %}" width="400" height="350">
+                <button class="cutoff">Out of Stock</button>
+                <h3 class="stock">Non-Vegetarian</h3>
+                <h1 class="drinks">Meat & Chicken</h1>
+                <a href="/meat_chicken/" class="shop">Shop Now</a>
+            </div>
+            
+        </div>
+
+        <div class="catagory">
+            <h2 class="top">Shop by Catagory</h2>
+            <h1 class="catagorys">Top Category Of Organic Food</h1>
+            <h5 class="element">Lorem ipsum dolor sit amet consectetur. Sit integer sit rhoncus nisl <br>magna risus amet at purus. Quam purus amet nunc dui<br> elementum.</h5>
+        </div>
+        
+        <div class="bakery">
+            <a href="/fruits/" class="catagory_btn">Fruits and vegetables</a>
+            <a href="/bakery/"class="catagory_btn">Bakery</a>
+            <a href="/seafood/" class="catagory_btn">meat and seafood</a>
+            <a href="/beverage/" class="catagory_btn">Beverage</a>
+            <a href="/snacks/" class="catagory_btn">Biscuits and snacks</a>
+        </div>
+
+       
+            <div class="dual">
+                   
+                    <img src="{% static 'image/template.jpg' %}" width="100%">
+                    <h2 class="pure">Fruits & Vegetables</h2>
+                    <h1 class="healthy">100% Organic And <br>Natural Fresh Vegetables</h1>
+                    <p class="purety">Lorem ipsum dolar sit amet consetetur.Morbi vitae risus in adipiscing orci.Tempor<br>tristue vulputate tortor adipiscing viverra pretium</p>
+                    <button class="btn-btn">Shop Now</button>
+              
+             </div>
+
+             <div class="tomato">
+                <img src="{% static 'image/tomato.jpg' %}" width="100%">
+                <h2 class="farm">About Organic Farm</h2>
+                <h1 class="quality">We Provide Top Quality<br>Grocery Products</h1>
+                <p class="dolor">Lorem ipsum dolor sit amet consectetur. Sagittis vestibulum erat<br> lectus in ipsum morbi. Ullamcorper vestibulum diam non tellus<br> tortor interdum sit quis amet. Sit ut enim felis tortor eget.</p>
+                <p class="mango">Magna tristique morbi nulla id proin egestas nibh sit eu. Quis<br> sed enim hendrerit nunc laoreet quisque duis convallis egestas.<br>  Aenean rhoncus attristique libero laoreet</p>
+                <a href="/about/" class="more">Know More</a>
+            </div>
+
+            <div class="seller">
+                <h2 class="beat">Shop Essentials</h2>
+                <h1 class="bestseller">Organic Farm Bestsellers</h1>
+                <p class="integer">Lorem ipsum dolor sit amet consectetur. Sit integer sit rhoncus nisl<br> magna risus amet at purus. Quam purus amet nunc dui <br>elementum.</p>
+            </div>
+
+            <div class="market">
+                <div class="marketing">
+                    <img src="{% static 'image/orange.jpg' %}" width="300px">
+                      <button class="off">50% Off</button>
+                      <h1 class="apples">Fresh Natural Oranges</h1>
+                      <h2 class="money">$8.45</h2>
+                      <a href="/cart/" class="cart">Add to Cart</a>
+                </div>
+                <div class="marketing">
+                    <img src="{% static 'image/cabbage.jpg' %}" width="300px">
+                      <button class="off">50% Off</button>
+                      <h1 class="apples">Organic cabbage</h1>
+                      <h2 class="money">$8.45</h2>
+                      <button class="cart">Add to Cart</button>
+                </div>
+                <div class="marketing">
+                    <img src="{% static 'image/apples.jpg' %}" width="300px">
+                      <button class="off">50% Off</button>
+                      <h1 class="apples">Red Apples Envy</h1>
+                       <h2 class="money">$8.45</h2>
+                      <button class="cart">Add to Cart</button>
+    
+                </div>
+                <div class="marketing">
+                    <img src="{% static 'image/avacado.jpg' %}" width="300px">
+                    <button class="off">50% Off</button>
+                   <h1 class="apples">Fruit Avacado</h1>
+                    <h2 class="money">$8.45</h2>
+                      <button class="cart">Add to Cart</button>
+          
+                </div>
+            </div>
+
+           <div class="exclusive">
+            <h2 class="out">Don't miss out</h2>
+            <h1 class="fashion">An Exclusive Style Of</h1>
+            <h1 class="fashions">Grocery Store</h1>
+            <p class="lorem">Lorem ipsum dolor sit amet consectetur. Sit integer sit rhoncus nisl magna risus </p>
+            <p class="lorems">amet at purus. Quam purus amet nunc dui elementum.</p>
+            <img src="{% static 'image/chocolate.jpg' %}" width="400px" class="chocolate" title="Fresh Fruits">
+            <img src="{% static 'image/cake.jpg' %}" width="400px" class="cake" title="Fresh Fruits">
+            <img src="{% static 'image/smooth.jpg' %}" width="400px" class="smooth" title="Fresh Fruits">
+            <img src="{% static 'image/fruits.jpg' %}" width="400px" class="basket" title="Fresh Fruits">
+           </div>
+
+           <div class="footer">
+           
+            <img src="https://premium-html-templates.mgtechnologies.co.in/mg-organics/assets/images/icons/Footer-truck.svg" class="mega">
+            <h1 class="shipping">Free Shipping</h1>
+            <p class="free">Lorem ipsum dolor sit amet <br>consectetur.</p>
+            <img src="https://premium-html-templates.mgtechnologies.co.in/mg-organics/assets/images/icons/Discount-Footer.svg" class="magnet">
+             <h1 class="daily">Daily Mega Discount</h1>
+             <p class="freelance">Lorem ipsum dolor sit amet <br>consectetur.</p>
+             <img src="https://premium-html-templates.mgtechnologies.co.in/mg-organics/assets/images/icons/Footer-apple.svg" class="products">
+             <h1 class="product">Fresh Products</h1>
+             <p class="freshness">Lorem ipsum dolor sit amet <br>consectetur</p>
+      
+             <h1 class="information">Information</h1>
+             <h5 class="about"> About us</h5>
+             <h5 class="contact">contact us</h5>
+             <h1 class="cat">Catagorys</h1>
+             <h5 class="crunch">Fruits & Vegetables</h5>
+             <h5 class="chips">Dairy & Beverage</h5>
+             <h5 class="chip">Meats & Seafood</h5>
+             <h5 class="meal">Bakery</h5>
+             <h5 class="meals">Biscuits & Snacks</h5>
+             <h1 class="news">Subscribe Newsletter</h1>
+             <p class="newspaper">Lorem ipsum dolor sit amet<br> consectetur. Facilisis.</p>
+             <input type="email" placeholder="Email Address.." class="address">
+             <h1 class="tip">MN ORGAICS</h1>
+             <h3 class="made">Made With By MN Technologies</h3>
+             <h4 class="terms">Terms & Conditions</h4>
+       
+       
+        </div>
+
+    
+      
+            
+      
+   
+
+
+</html>
+
+
+
+ 

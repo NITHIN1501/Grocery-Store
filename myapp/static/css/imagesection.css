@@ -1,0 +1,17 @@
+
+.ss{
+    position: absolute;
+  
+}
+body{
+   
+    width: 100%;
+    height: 800px;
+}
+.kebab{
+    border-radius: 30px;
+    position: absolute;
+}
+.ssm{
+    position: relative;
+}

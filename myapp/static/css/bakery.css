@@ -1,0 +1,54 @@
+.wings{
+    float: right;
+   margin-right: 53%;
+}
+.beefs{
+    float: right;
+   margin-right: 51%;
+}
+.meat{
+      float: right;
+   margin-right: 52%;
+}
+.grass{
+     float: right;
+   margin-right: 48%;
+}
+.greenary{
+    float: right;
+   margin-right: 50%;
+}
+
+
+
+.fruits{
+    margin-left: 5%;
+}
+.img{
+    margin-top: 1%;
+}
+.amount{
+    float: right;
+    margin-top: 2%;
+    margin-right: -45%;
+ 
+}
+.text{
+    margin-left: 16%;
+    margin-top: -2%;
+}
+.btn{
+    margin-left: 55%;
+    font-size: 20px;
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: -20%;
+    border: none;
+    color: white;
+    background-color: orange;
+    cursor: pointer;
+}
+.btn:hover{
+    background-color: green;
+  
+}
